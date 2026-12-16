@@ -1,4 +1,4 @@
-# Loopline
+# Loopline - Customer-Complaint-Analysis-and-Solution-Recommendation
 
 Banking complaint classification system — undergraduate thesis project.
 
